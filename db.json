@@ -1,0 +1,39 @@
+{
+  "marcas": [
+    { "id": "1", "nome": "Volkswagen" },
+    { "id": "2", "nome": "Fiat" },
+    { "id": "3", "nome": "Chevrolet" },
+    { "id": "4", "nome": "Toyota" }
+  ],
+  "categorias": [
+    { "id": "1", "nome": "Econômico", "valorLocacao": 120 },
+    { "id": "2", "nome": "Intermediário", "valorLocacao": 180 },
+    { "id": "3", "nome": "SUV", "valorLocacao": 280 },
+    { "id": "4", "nome": "Executivo", "valorLocacao": 400 }
+  ],
+  "modelos": [
+    { "id": "1", "nome": "Gol", "ano": 2024, "marcaId": "1", "categoriaId": "1" },
+    { "id": "2", "nome": "Argo", "ano": 2024, "marcaId": "2", "categoriaId": "1" },
+    { "id": "3", "nome": "Onix Plus", "ano": 2023, "marcaId": "3", "categoriaId": "2" },
+    { "id": "4", "nome": "T-Cross", "ano": 2024, "marcaId": "1", "categoriaId": "3" },
+    { "id": "5", "nome": "Corolla", "ano": 2024, "marcaId": "4", "categoriaId": "4" }
+  ],
+  "veiculos": [
+    { "id": "1", "chassi": "9BWZZZ377VT004251", "placa": "ABC1D23", "anoFabricacao": 2024, "cor": "Prata", "kmRodado": 15000, "modeloId": "1", "foto": "/carros/gol.jpg", "emManutencao": false },
+    { "id": "2", "chassi": "9BD195154M0123456", "placa": "DEF2G34", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 8200, "modeloId": "2", "foto": "/carros/argo.jpg", "emManutencao": false },
+    { "id": "3", "chassi": "9BGKS48T0NG234567", "placa": "GHI3J45", "anoFabricacao": 2023, "cor": "Preto", "kmRodado": 22000, "modeloId": "3", "foto": "/carros/onix.jpg", "emManutencao": false },
+    { "id": "4", "chassi": "9BWAA45U8NP456789", "placa": "JKL4M56", "anoFabricacao": 2024, "cor": "Cinza", "kmRodado": 5400, "modeloId": "4", "foto": "/carros/tcross.jpg", "emManutencao": false },
+    { "id": "5", "chassi": "9BRBL3HE0P0345678", "placa": "MNO5P67", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 3100, "modeloId": "5", "foto": "/carros/corolla.jpg", "emManutencao": false }
+  ],
+  "manutencoes": [],
+  "clientes": [
+    { "id": "1", "nome": "Ana Souza", "cpf": "111.222.333-44", "cnh": "12345678901", "validadeCnh": "2029-08-15", "telefone": "(62) 99999-1111", "email": "ana@email.com", "endereco": "Rua das Flores, 100, Goiânia" },
+    { "id": "2", "nome": "Carlos Lima", "cpf": "555.666.777-88", "cnh": "98765432109", "validadeCnh": "2030-02-20", "telefone": "(62) 98888-2222", "email": "carlos@email.com", "endereco": "Av. Goiás, 250, Goiânia" },
+    { "id": "3", "nome": "Marina Alves", "cpf": "999.888.777-66", "cnh": "11223344556", "validadeCnh": "2025-05-20", "telefone": "(62) 97777-3333", "email": "marina@email.com", "endereco": "Rua 7, 45, Aparecida de Goiânia" }
+  ],
+  "locacoes": [],
+  "contratos": [],
+  "vistorias": [],
+  "pagamentos": [],
+  "notasFiscais": []
+}
