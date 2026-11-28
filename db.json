@@ -1,9 +1,8 @@
 {
   "marcas": [
     { "id": "1", "nome": "Volkswagen" },
-    { "id": "2", "nome": "Fiat" },
-    { "id": "3", "nome": "Chevrolet" },
-    { "id": "4", "nome": "Toyota" }
+    { "id": "2", "nome": "Honda" },
+    { "id": "3", "nome": "Audi" }
   ],
   "categorias": [
     { "id": "1", "nome": "Econômico", "valorLocacao": 120 },
@@ -13,17 +12,22 @@
   ],
   "modelos": [
     { "id": "1", "nome": "Gol", "ano": 2024, "marcaId": "1", "categoriaId": "1" },
-    { "id": "2", "nome": "Argo", "ano": 2024, "marcaId": "2", "categoriaId": "1" },
-    { "id": "3", "nome": "Onix Plus", "ano": 2023, "marcaId": "3", "categoriaId": "2" },
-    { "id": "4", "nome": "T-Cross", "ano": 2024, "marcaId": "1", "categoriaId": "3" },
-    { "id": "5", "nome": "Corolla", "ano": 2024, "marcaId": "4", "categoriaId": "4" }
+    { "id": "2", "nome": "Civic", "ano": 2024, "marcaId": "2", "categoriaId": "2" },
+    { "id": "3", "nome": "A3", "ano": 2024, "marcaId": "3", "categoriaId": "4" }
   ],
   "veiculos": [
-    { "id": "1", "chassi": "9BWZZZ377VT004251", "placa": "ABC1D23", "anoFabricacao": 2024, "cor": "Prata", "kmRodado": 15000, "modeloId": "1", "foto": "/carros/gol.jpg", "emManutencao": false },
-    { "id": "2", "chassi": "9BD195154M0123456", "placa": "DEF2G34", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 8200, "modeloId": "2", "foto": "/carros/argo.jpg", "emManutencao": false },
-    { "id": "3", "chassi": "9BGKS48T0NG234567", "placa": "GHI3J45", "anoFabricacao": 2023, "cor": "Preto", "kmRodado": 22000, "modeloId": "3", "foto": "/carros/onix.jpg", "emManutencao": false },
-    { "id": "4", "chassi": "9BWAA45U8NP456789", "placa": "JKL4M56", "anoFabricacao": 2024, "cor": "Cinza", "kmRodado": 5400, "modeloId": "4", "foto": "/carros/tcross.jpg", "emManutencao": false },
-    { "id": "5", "chassi": "9BRBL3HE0P0345678", "placa": "MNO5P67", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 3100, "modeloId": "5", "foto": "/carros/corolla.jpg", "emManutencao": false }
+    { "id": "1", "chassi": "9BWZZZ377VT004251", "placa": "ABC1D23", "anoFabricacao": 2024, "cor": "Prata", "kmRodado": 15000, "modeloId": "1", "foto": "/carros/gol/gol1.jpg", "emManutencao": false },
+    { "id": "2", "chassi": "9BWAB45U8NP100002", "placa": "ABD2E34", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 8200, "modeloId": "1", "foto": "/carros/gol/gol2.jpg", "emManutencao": false },
+    { "id": "3", "chassi": "9BWAB45U8NP100003", "placa": "ABE3F45", "anoFabricacao": 2024, "cor": "Preto", "kmRodado": 22000, "modeloId": "1", "foto": "/carros/gol/gol3.jpg", "emManutencao": false },
+    { "id": "4", "chassi": "9BWAB45U8NP100004", "placa": "ABF4G56", "anoFabricacao": 2024, "cor": "Vermelho", "kmRodado": 5400, "modeloId": "1", "foto": "/carros/gol/gol4.jpg", "emManutencao": false },
+    { "id": "5", "chassi": "93HFC2640NZ200005", "placa": "CIV1A11", "anoFabricacao": 2024, "cor": "Cinza", "kmRodado": 12000, "modeloId": "2", "foto": "/carros/civic/civic1.jpg", "emManutencao": false },
+    { "id": "6", "chassi": "93HFC2640NZ200006", "placa": "CIV2B22", "anoFabricacao": 2024, "cor": "Preto", "kmRodado": 9000, "modeloId": "2", "foto": "/carros/civic/civic2.jpg", "emManutencao": false },
+    { "id": "7", "chassi": "93HFC2640NZ200007", "placa": "CIV3C33", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 17500, "modeloId": "2", "foto": "/carros/civic/civic3.jpg", "emManutencao": false },
+    { "id": "8", "chassi": "93HFC2640NZ200008", "placa": "CIV4D44", "anoFabricacao": 2024, "cor": "Prata", "kmRodado": 3000, "modeloId": "2", "foto": "/carros/civic/civic4.jpg", "emManutencao": false },
+    { "id": "9", "chassi": "WAUZZZ8V0NA300009", "placa": "AUD1A11", "anoFabricacao": 2024, "cor": "Preto", "kmRodado": 4000, "modeloId": "3", "foto": "/carros/audi/audi1.jpg", "emManutencao": false },
+    { "id": "10", "chassi": "WAUZZZ8V0NA300010", "placa": "AUD2B22", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 6500, "modeloId": "3", "foto": "/carros/audi/audi2.jpg", "emManutencao": false },
+    { "id": "11", "chassi": "WAUZZZ8V0NA300011", "placa": "AUD3C33", "anoFabricacao": 2024, "cor": "Cinza", "kmRodado": 2500, "modeloId": "3", "foto": "/carros/audi/audi3.jpg", "emManutencao": false },
+    { "id": "12", "chassi": "WAUZZZ8V0NA300012", "placa": "AUD4D44", "anoFabricacao": 2024, "cor": "Azul", "kmRodado": 7800, "modeloId": "3", "foto": "/carros/audi/audi4.jpg", "emManutencao": false }
   ],
   "manutencoes": [],
   "clientes": [
