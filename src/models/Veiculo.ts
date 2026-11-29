@@ -33,3 +33,15 @@ export function descobrirStatusVeiculo(veiculo: Veiculo, locacoes: Locacao[]): S
   );
   return locado ? "LOCADO" : "DISPONIVEL";
 }
+
+export const textoStatusVeiculo: Record<StatusVeiculo, string> = {
+  DISPONIVEL: "Disponível",
+  LOCADO: "Locado",
+  MANUTENCAO: "Em manutenção",
+};
+
+export const corStatusVeiculo: Record<StatusVeiculo, string> = {
+  DISPONIVEL: "success",
+  LOCADO: "danger",
+  MANUTENCAO: "warning",
+};

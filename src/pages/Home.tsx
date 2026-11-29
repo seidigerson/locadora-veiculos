@@ -6,25 +6,14 @@ import type { Categoria } from "../models/Categoria";
 import type { Locacao } from "../models/Locacao";
 import type { Marca } from "../models/Marca";
 import type { Modelo } from "../models/Modelo";
-import { descobrirStatusVeiculo } from "../models/Veiculo";
-import type { StatusVeiculo, Veiculo } from "../models/Veiculo";
+import { corStatusVeiculo, descobrirStatusVeiculo, textoStatusVeiculo } from "../models/Veiculo";
+import type { Veiculo } from "../models/Veiculo";
 import { categoriaService } from "../service/categoriaService";
 import { locacaoService } from "../service/locacaoService";
 import { marcaService } from "../service/marcaService";
 import { modeloService } from "../service/modeloService";
 import { veiculoService } from "../service/veiculoService";
 
-const textoStatus: Record<StatusVeiculo, string> = {
-  DISPONIVEL: "Disponível",
-  LOCADO: "Locado",
-  MANUTENCAO: "Em manutenção",
-};
-
-const corStatus: Record<StatusVeiculo, string> = {
-  DISPONIVEL: "success",
-  LOCADO: "danger",
-  MANUTENCAO: "warning",
-};
 
 export default function Home() {
   const [listaMarcas, setListaMarcas] = useState<Marca[]>([]);
@@ -150,9 +139,9 @@ export default function Home() {
                         <br />
                         {veiculo.kmRodado.toLocaleString("pt-BR")} km
                       </p>
-                      <span className={`badge text-bg-${corStatus[status]}`}>
-                        {textoStatus[status]}
-                      </span>
+                      <span className={`badge text-bg-${corStatusVeiculo[status]}`}>
+                        {textoStatusVeiculo[status]}
+                       </span>
                     </div>
                   </div>
                 </div>
