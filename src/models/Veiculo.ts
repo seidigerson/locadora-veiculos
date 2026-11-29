@@ -1,3 +1,4 @@
+import type { Locacao } from "./Locacao";
 export type StatusVeiculo = "DISPONIVEL" | "LOCADO" | "MANUTENCAO";
 
 export interface Veiculo {
@@ -22,3 +23,13 @@ export const veiculoInicial: Veiculo = {
   foto: "",
   emManutencao: false,
 };
+
+export function descobrirStatusVeiculo(veiculo: Veiculo, locacoes: Locacao[]): StatusVeiculo {
+  if (veiculo.emManutencao) {
+    return "MANUTENCAO";
+  }
+  const locado = locacoes.some(
+    (locacao) => locacao.veiculoId === veiculo.id && locacao.status === "ABERTA"
+  );
+  return locado ? "LOCADO" : "DISPONIVEL";
+}
