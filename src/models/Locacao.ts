@@ -63,3 +63,11 @@ export function agoraParaInput(diasAFrente = 0): string {
   const hora = data.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
   return `${dia}T${hora}`;
 }
+
+export function formatarMoeda(valor: number): string {
+  return valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+}
+
+export function formatarData(data: string): string {
+  return new Date(data.length === 10 ? `${data}T00:00:00` : data).toLocaleDateString("pt-BR");
+}
