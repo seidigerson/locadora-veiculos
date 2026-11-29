@@ -39,3 +39,27 @@ export function calcularValorLocacao(
 ): number {
   return calcularDiarias(dataRetirada, dataFinal) * valorDiaria;
 }
+
+export const textoStatusLocacao: Record<StatusLocacao, string> = {
+  ABERTA: "Aberta",
+  FINALIZADA: "Finalizada",
+  CANCELADA: "Cancelada",
+};
+
+export const corStatusLocacao: Record<StatusLocacao, string> = {
+  ABERTA: "primary",
+  FINALIZADA: "success",
+  CANCELADA: "secondary",
+};
+
+export function formatarDataHora(valor: string): string {
+  return new Date(valor).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+}
+
+export function agoraParaInput(diasAFrente = 0): string {
+  const data = new Date();
+  data.setDate(data.getDate() + diasAFrente);
+  const dia = data.toLocaleDateString("sv-SE");
+  const hora = data.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  return `${dia}T${hora}`;
+}

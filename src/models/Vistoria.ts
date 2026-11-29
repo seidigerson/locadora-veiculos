@@ -19,3 +19,9 @@ export const vistoriaInicial: Vistoria = {
   observacoes: "",
   locacaoId: "",
 };
+
+export const niveisCombustivel: NivelCombustivel[] = ["VAZIO", "1/4", "1/2", "3/4", "CHEIO"];
+
+export function ehNivelCombustivel(valor: string): valor is NivelCombustivel {
+  return niveisCombustivel.some((nivel) => nivel === valor);
+}
