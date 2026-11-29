@@ -3,7 +3,11 @@ import { Alert } from "./components/Alert";
 import { Navbar } from "./components/Navbar";
 import CategoriaForm from "./pages/categorias/CategoriaForm";
 import CategoriaList from "./pages/categorias/CategoriaList";
+import ClienteForm from "./pages/clientes/ClienteForm";
+import ClienteList from "./pages/clientes/ClienteList";
 import Home from "./pages/Home";
+import ManutencaoForm from "./pages/manutencoes/ManutencaoForm";
+import ManutencaoList from "./pages/manutencoes/ManutencaoList";
 import MarcaForm from "./pages/marcas/MarcaForm";
 import MarcaList from "./pages/marcas/MarcaList";
 import ModeloForm from "./pages/modelos/ModeloForm";
@@ -29,6 +33,12 @@ export default function App() {
         <Route path="/veiculos" element={<VeiculoList />} />
         <Route path="/veiculos/novo" element={<VeiculoForm />} />
         <Route path="/veiculos/editar/:id" element={<VeiculoForm />} />
+        <Route path="/manutencoes" element={<ManutencaoList />} />
+        <Route path="/manutencoes/novo" element={<ManutencaoForm />} />
+        <Route path="/manutencoes/editar/:id" element={<ManutencaoForm />} />
+        <Route path="/clientes" element={<ClienteList />} />
+        <Route path="/clientes/novo" element={<ClienteForm />} />
+        <Route path="/clientes/editar/:id" element={<ClienteForm />} />
         <Route
           path="*"
           element={
