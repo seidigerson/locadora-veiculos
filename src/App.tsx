@@ -6,8 +6,11 @@ import CategoriaList from "./pages/categorias/CategoriaList";
 import ClienteForm from "./pages/clientes/ClienteForm";
 import ClienteList from "./pages/clientes/ClienteList";
 import Home from "./pages/Home";
+import DevolucaoForm from "./pages/locacoes/DevolucaoForm";
+import LocacaoDetalhe from "./pages/locacoes/LocacaoDetalhe";
 import LocacaoForm from "./pages/locacoes/LocacaoForm";
 import LocacaoList from "./pages/locacoes/LocacaoList";
+import PagamentoForm from "./pages/locacoes/PagamentoForm";
 import ManutencaoForm from "./pages/manutencoes/ManutencaoForm";
 import ManutencaoList from "./pages/manutencoes/ManutencaoList";
 import MarcaForm from "./pages/marcas/MarcaForm";
@@ -43,6 +46,9 @@ export default function App() {
         <Route path="/clientes/editar/:id" element={<ClienteForm />} />
         <Route path="/locacoes" element={<LocacaoList />} />
         <Route path="/locacoes/novo" element={<LocacaoForm />} />
+        <Route path="/locacoes/:id" element={<LocacaoDetalhe />} />
+        <Route path="/locacoes/:id/devolucao" element={<DevolucaoForm />} />
+        <Route path="/locacoes/:id/pagamento" element={<PagamentoForm />} />
         <Route
           path="*"
           element={
