@@ -1,4 +1,4 @@
-import type { Pagamento } from "../models/Pagamento";
+import type { NotaFiscal } from "../models/NotaFiscal";
 import { criarServico } from "./crud";
 
-export const pagamentoService = criarServico<Pagamento>("/pagamentos");
+export const notaFiscalService = criarServico<NotaFiscal>("/notasFiscais");
