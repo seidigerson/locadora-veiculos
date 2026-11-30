@@ -112,6 +112,17 @@ export default function VeiculoList() {
         );
       },
     },
+    {
+      titulo: "Manutenções",
+      render: (veiculo) => (
+        <Button
+          label="Histórico"
+          variant="secondary"
+          pequeno
+          onClick={() => navigate(`/manutencoes?veiculoId=${veiculo.id}`)}
+        />
+      ),
+    },
   ];
 
   async function confirmarExclusao() {
